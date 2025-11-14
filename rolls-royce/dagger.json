@@ -1,0 +1,7 @@
+{
+  "name": "rolls-royce",
+  "engineVersion": "v0.19.6",
+  "sdk": {
+    "source": "go"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "function-caching-test",
+  "engineVersion": "v0.19.6",
+  "sdk": {
+    "source": "go"
+  },
+  "dependencies": [
+    {
+      "name": "drive",
+      "source": "drive"
+    },
+    {
+      "name": "rolls-royce",
+      "source": "rolls-royce"
+    }
+  ]
+}
